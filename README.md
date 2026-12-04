@@ -1,6 +1,6 @@
-# Dropshipping Order Fulfillment for DSers
+# Dropshipping Order Fulfillment & Tracking for DSers
 
-Dropshipping order fulfillment with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track parcels, send tracking numbers to your store, and handle late, lost, and disputed deliveries.
+Dropshipping order fulfillment and tracking with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track orders and packages, sync tracking numbers to your store, and handle late, lost, and disputed deliveries.
 
 Fulfilling dropshipping orders means checking every new order, fixing the ones a supplier will not take, placing and paying for supplier orders, then chasing tracking numbers and answering customers about late parcels. This plugin does that work in one Claude conversation, with your own DSers account:
 
@@ -37,7 +37,7 @@ The DSers connection also gives Claude the DSers tools for the rest of a dropshi
 
 ## Install
 
-**Claude (web, desktop, and Cowork)**: once the plugin is listed in the Claude directory, open Customize → Plugins, search for Dropshipping Order Fulfillment for DSers, and add it. Then connect DSers from the plugin's Connectors tab and sign in to DSers. On Team and Enterprise plans, an owner may need to add the plugin for the organization first.
+**Claude (web, desktop, and Cowork)**: once the plugin is listed in the Claude directory, open Customize → Plugins, search for Dropshipping Order Fulfillment & Tracking for DSers, and add it. Then connect DSers from the plugin's Connectors tab and sign in to DSers. On Team and Enterprise plans, an owner may need to add the plugin for the organization first.
 
 **Claude Code**
 

@@ -1,8 +1,8 @@
 {
   "name": "dropshipping-order-fulfillment-for-dsers",
-  "displayName": "Dropshipping Order Fulfillment for DSers",
-  "version": "0.1.0",
-  "description": "Dropshipping order fulfillment with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track parcels, send tracking numbers to your store, and handle late, lost, and disputed deliveries.",
+  "displayName": "Dropshipping Order Fulfillment & Tracking for DSers",
+  "version": "0.1.1",
+  "description": "Dropshipping order fulfillment and tracking with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track orders and packages, sync tracking numbers to your store, and handle late, lost, and disputed deliveries.",
   "author": {
     "name": "lofder",
     "url": "https://github.com/lofder"
@@ -20,10 +20,14 @@
     "order-fulfillment",
     "fulfillment",
     "order-automation",
+    "order-management",
     "bulk-order",
     "order-tracking",
+    "dropshipping-order-tracking",
     "package-tracking",
     "tracking-number",
+    "aliexpress-tracking",
+    "chargebacks",
     "aliexpress",
     "aliexpress-dropshipping",
     "aliexpress-orders",
