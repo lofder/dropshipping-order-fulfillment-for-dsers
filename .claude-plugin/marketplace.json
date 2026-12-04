@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dropshipping-order-fulfillment-for-dsers",
+  "description": "Dropshipping order fulfillment with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track parcels, send tracking numbers to your store, and handle late, lost, and disputed deliveries.",
+  "owner": {
+    "name": "lofder",
+    "url": "https://github.com/lofder"
+  },
+  "plugins": [
+    {
+      "name": "dropshipping-order-fulfillment-for-dsers",
+      "description": "Dropshipping order fulfillment with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track parcels, send tracking numbers to your store, and handle late, lost, and disputed deliveries.",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "lofder",
+        "url": "https://github.com/lofder"
+      },
+      "homepage": "https://github.com/lofder/dropshipping-order-fulfillment-for-dsers",
+      "repository": "https://github.com/lofder/dropshipping-order-fulfillment-for-dsers",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "dropshipping",
+        "dropship",
+        "dropshipper",
+        "dropshipping-order-fulfillment",
+        "order-fulfillment",
+        "fulfillment",
+        "order-automation",
+        "bulk-order",
+        "order-tracking",
+        "package-tracking",
+        "tracking-number",
+        "aliexpress",
+        "aliexpress-dropshipping",
+        "aliexpress-orders",
+        "alibaba",
+        "1688",
+        "dvan",
+        "dsers",
+        "dsers-mcp",
+        "ecommerce",
+        "mcp",
+        "shopify",
+        "wix",
+        "woocommerce",
+        "ebay",
+        "tiktok-shop",
+        "amazon",
+        "walmart",
+        "big-cartel",
+        "jumpseller",
+        "bigcommerce",
+        "shopline",
+        "lpqv"
+      ]
+    }
+  ]
+}
