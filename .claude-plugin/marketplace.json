@@ -10,7 +10,7 @@
     {
       "name": "dropshipping-order-fulfillment-for-dsers",
       "description": "Dropshipping order fulfillment and tracking with DSers: see which orders are waiting, fix what blocks them, and get them placed with AliExpress and other suppliers; then track orders and packages, sync tracking numbers to your store, and handle late, lost, and disputed deliveries.",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "source": "./",
       "author": {
         "name": "lofder",
