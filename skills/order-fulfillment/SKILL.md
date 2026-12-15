@@ -2,10 +2,10 @@
 name: order-fulfillment
 description: "Moves a dropshipping seller's DSers orders from paid by the customer to placed and paid with the supplier: shows how many orders are waiting, explains why an order cannot be placed (shipping method, address, unmapped or out-of-stock items), fixes the address, shipping method, or supplier on an order, places orders with suppliers, creates payment links for orders awaiting payment, cancels eligible supplier orders, and refreshes supplier order details. Use when the user asks about new, stuck, failed, or unpaid orders, wants to place or pay for orders, asks why an order is not going through, or has an item that went out of stock after the customer paid. Not for tracking parcels after they ship (package-tracking) or changing a product's supplier for all future orders."
 license: MIT
-compatibility: "Requires the DSers connector (https://ai.dsers.com/mcp) and a DSers plan that includes MCP Connection."
+compatibility: "Requires the DSers connector and a DSers plan that includes MCP Connection."
 metadata:
   author: DSers
-  version: "0.1.5"
+  version: "0.1.6"
 ---
 
 # Order fulfillment
@@ -73,7 +73,7 @@ Placing orders
 
 1. **List.** `DSers:list_orders` with `status` awaiting_order. Group the orders by supplier platform and store, because placement and diagnosis work one supplier platform at a time.
 2. **Diagnose.** For each group, call `DSers:diagnose_order_issue` with that `supplier_platform_id` and `status` awaiting_order. An order is ready only when the result says placement is allowed and the check is complete; anything unknown or incomplete is not ready.
-3. **Fix.** For each blocked order, use the matching fix in [references/order-blockers.md](references/order-blockers.md), then diagnose again. If the user does not want to fix an order now, leave it out.
+3. **Fix.** For each blocked order, use the matching fix in [references/order-blockers.md](references/order-blockers.md), then diagnose again. If the user does not want to fix an order now, leave it out. Do the reads a fix needs before you reply, and show the result in that reply: for a missing shipping method, the options with cost, delivery time, and tracking, and the one you recommend. Do not ask whether to look something up; ask only before saving a change.
 4. **Preview.** Show one table of the ready orders: order number, store, items and quantities, supplier, shipping method, supplier cost, order revenue, and profit, each with its currency. Flag orders whose cost is higher than the revenue. Say that placing creates real supplier orders, and that paying the supplier is the next step. If the supplier platform has several supplier accounts, ask which one to use.
 5. **Place.** Call `DSers:place_orders_to_suppliers` with the exact order IDs in `selected` mode: up to 20 orders per call, all from one supplier platform and one store platform (such as Shopify). Never use filters to stand in for orders the user named.
    - **AliExpress**: the call returns a DSers page with the selected orders instead of placing them. Give the link and tell the user to finish placing and paying there.
@@ -110,7 +110,7 @@ Follow [references/order-problems.md](references/order-problems.md): find a repl
 - When choosing a shipping method for an order, pass the quote's own cost and currency; leaving the cost out records it as zero.
 - Show an order's address and contact details only when the task needs them.
 - An order with items from several suppliers is placed per supplier. Say which items each step covers.
-- Before answering about a customer cancellation, refund, or return, read [references/order-problems.md](references/order-problems.md). Do not state consumer-law or payment-platform rules from memory. Give each rule you state with its own official link from [references/rules.md](references/rules.md).
+- Before answering about a customer cancellation, refund, or return, read [references/order-problems.md](references/order-problems.md). Do not state consumer-law or payment-platform rules from memory. Name the official source of each rule you state, as listed in [references/rules.md](references/rules.md). Do not add a web address for it from memory.
 
 ## References
 
