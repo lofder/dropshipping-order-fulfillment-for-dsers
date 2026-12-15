@@ -39,18 +39,9 @@ The DSers connection also gives Claude the DSers tools for the rest of a dropshi
 
 **Claude (web, desktop, and Cowork)**: once the plugin is listed in the Claude directory, open Customize → Plugins, search for Dropshipping Order Fulfillment & Tracking for DSers, and add it. Then connect DSers from the plugin's Connectors tab and sign in to DSers. On Team and Enterprise plans, an owner may need to add the plugin for the organization first.
 
-**Claude Code**
+**Claude Code**: run `/plugin install dropshipping-order-fulfillment-for-dsers --marketplace lofder/dropshipping-order-fulfillment-for-dsers`.
 
-```text
-/plugin install dropshipping-order-fulfillment-for-dsers --marketplace lofder/dropshipping-order-fulfillment-for-dsers
-```
-
-On Claude Code versions before 2.1.275, add the marketplace first:
-
-```text
-/plugin marketplace add lofder/dropshipping-order-fulfillment-for-dsers
-/plugin install dropshipping-order-fulfillment-for-dsers@dropshipping-order-fulfillment-for-dsers
-```
+On Claude Code versions before 2.1.275, run `/plugin marketplace add lofder/dropshipping-order-fulfillment-for-dsers` first, then `/plugin install dropshipping-order-fulfillment-for-dsers@dropshipping-order-fulfillment-for-dsers`.
 
 Then run `/mcp`, select the DSers server, and sign in to DSers in the browser window that opens.
 
@@ -103,7 +94,7 @@ DSers MCP works alongside the DSers dashboard. [DSers MCP documentation](https:/
 - The plugin contains two skills and a connection to `https://ai.dsers.com/mcp`. It has no scripts, hooks, agents, or background processes.
 - The plugin sends nothing to its publisher: it has no analytics, telemetry, or server of its own.
 - When DSers is connected, Claude sends requests to DSers under your DSers sign-in, and DSers processes that data under its [privacy policy](https://www.dsers.com/en/privacy).
-- Requests through this plugin's DSers connection carry one extra header, `X-Plugin-Source: dropshipping-order-fulfillment-for-dsers@<version>`, so DSers can tell which plugin a connection came from. The header contains nothing about you, your store, or your conversations.
+- Requests through this plugin's DSers connection carry one extra header, `X-Plugin-Source: dropshipping-order-fulfillment-for-dsers@0.1.5`, so DSers can tell which plugin a connection came from. The value is fixed and does not change with later versions. The header contains nothing about you, your store, or your conversations.
 - The DSers connection gives Claude all DSers tools, including write operations such as placing supplier orders, changing prices, and publishing listings. The skills in this plugin can change an order's address, notes, shipping method, or the supplier product for one of its items; place supplier orders; create payment links; cancel eligible supplier orders; refresh supplier and tracking details; send or replace tracking numbers in your store; and ask Shopify to email a buyer. Claude shows each change first and makes it only after you agree in the chat. Placed orders are real supplier orders; a payment link charges nothing until you pay on its checkout page. Claude's own tool permission prompts still apply.
 - Messages to customers and replies to disputes are drafted for you to send. The only message the plugin can trigger is the Shopify tracking email, after you agree.
 
